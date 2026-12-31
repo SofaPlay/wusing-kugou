@@ -1,0 +1,34 @@
+{
+  "name": "wusing-kugou",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server/start.cjs",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server/start.cjs",
+    "build:qa": "node tools/build.cjs",
+    "test:live": "node tools/live.cjs",
+    "test:live:singers": "node tools/live-singers.cjs",
+    "market:validate": "node node_modules/@wusing-ktv/song-source-sdk/market.cjs validate",
+    "market:publish": "node node_modules/@wusing-ktv/song-source-sdk/market.cjs publish",
+    "market:metadata": "node node_modules/@wusing-ktv/song-source-sdk/market.cjs metadata",
+    "build:release": "node tools/build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "kugoumusicapi": "https://codeload.github.com/MakcRe/KuGouMusicApi/tar.gz/a1c2a1e792622b3ae054b56d08791a3fb8e133f2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@wusing-ktv/song-source-sdk": "file:tools/wusing-ktv-song-source-sdk-13.0.0.tgz"
+  },
+  "overrides": {
+    "node-forge": "1.4.4"
+  }
+}

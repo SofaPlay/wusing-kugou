@@ -1,0 +1,630 @@
+[
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 1,
+      "original_index": 1
+    },
+    "album_audio_id": 990486083,
+    "songname": "白日梦醒",
+    "authors": [
+      {
+        "author_id": 23504132,
+        "author_name": "周太初"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "FB6C0A7EC637ECFA8438A4B4475F0170",
+      "duration_128": 211000
+    },
+    "mvdata": [
+      {
+        "id": "19135341",
+        "hash": "6229EDB2AFD97FB7E322C7D1B8D07AF2"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 2,
+      "original_index": 2
+    },
+    "album_audio_id": 991608746,
+    "songname": "再唱梅花谣",
+    "authors": [
+      {
+        "author_id": 23622556,
+        "author_name": "江三丰"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "22BA78491F6A8333114EB25741BD2AD5",
+      "duration_128": 185000
+    },
+    "mvdata": [
+      {
+        "id": "19230856",
+        "hash": "419700DF0E9DA4DC3AC5BECB9CCBF83E"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 3,
+      "original_index": 3
+    },
+    "album_audio_id": 986124019,
+    "songname": "慌啥子嘛",
+    "authors": [
+      {
+        "author_id": 85511,
+        "author_name": "赵本山"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "C7B1D05DE4585E4E4B76832B7DA8D3E3",
+      "duration_128": 189000
+    },
+    "mvdata": [
+      {
+        "id": "18627668",
+        "hash": "4E086BC83AB814496E0275D49BB59005"
+      }
+    ],
+    "video_info": {
+      "video_id": 18627668,
+      "video_hash": "3B489143795BDF6130C4E6C6457248F3"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 4,
+      "original_index": 4
+    },
+    "album_audio_id": 984765950,
+    "songname": "窗外的泪光 (窗外照着我的月亮)",
+    "authors": [
+      {
+        "author_id": 23051566,
+        "author_name": "浅浅微醺"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "3C3982758F52B5ED7F50EC024F97B836",
+      "duration_128": 183000
+    },
+    "mvdata": [
+      {
+        "id": "18741461",
+        "hash": "522BE64B4F9CE99AE9495E2F3C467993"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 5,
+      "original_index": 5
+    },
+    "album_audio_id": 968734427,
+    "songname": "慌啥子嘛",
+    "authors": [
+      {
+        "author_id": 22821916,
+        "author_name": "村口吴老二"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "D0F928C394C175BC0F4CAD8B9C3B5E9E",
+      "duration_128": 186000
+    },
+    "mvdata": [
+      {
+        "id": "18742072",
+        "hash": "F5CE4E303EA0F0D11CFB8FA7B621835D"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 6,
+      "original_index": 6
+    },
+    "album_audio_id": 967181113,
+    "songname": "北京没有你",
+    "authors": [
+      {
+        "author_id": 21785016,
+        "author_name": "z阿康"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "84F2B52A45C39FC1C1AB1D883FCAA7BF",
+      "duration_128": 247000
+    },
+    "mvdata": [
+      {
+        "id": "18742438",
+        "hash": "7DF824614AB2CC426E223C4DAF517F36"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 7,
+      "original_index": 7
+    },
+    "album_audio_id": 39960424,
+    "songname": "天龙八部之宿敌",
+    "authors": [
+      {
+        "author_id": 3047,
+        "author_name": "许嵩"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "9092283E08915874302A9C64032BC79D",
+      "duration_128": 264306
+    },
+    "mvdata": [
+      {
+        "id": "202694",
+        "hash": "9AC35C6A73B025405BEBD6E450DB5FAF"
+      }
+    ],
+    "video_info": {
+      "video_id": 202694,
+      "video_hash": "7D86D5E8FBB897D046D1C777104AA4B9"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 8,
+      "original_index": 8
+    },
+    "album_audio_id": 983600563,
+    "songname": "陪你一起走天涯",
+    "authors": [
+      {
+        "author_id": 23236582,
+        "author_name": "周笙"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "34824456554D74215E2FF515ACB58897",
+      "duration_128": 194000
+    },
+    "mvdata": [
+      {
+        "id": "19349640",
+        "hash": "7D9DF8D6D843D11010284991F7AC196A"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 9,
+      "original_index": 9
+    },
+    "album_audio_id": 32092078,
+    "songname": "我不难过",
+    "authors": [
+      {
+        "author_id": 5826,
+        "author_name": "孙燕姿"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "3FD7E1EC51122C745C637735C8BDE716",
+      "duration_128": 320444
+    },
+    "mvdata": [
+      {
+        "id": "50492",
+        "hash": "D6C3C0150674831E116D7AC4172C90ED"
+      }
+    ],
+    "video_info": {
+      "video_id": 50492,
+      "video_hash": "578CF283D47FBF2408CCF1AA735BDF17"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 10,
+      "original_index": 10
+    },
+    "album_audio_id": 32078131,
+    "songname": "趁早",
+    "authors": [
+      {
+        "author_id": 6809,
+        "author_name": "张惠妹"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "D10DBCC3B9B0B88ED0632453C8611A75",
+      "duration_128": 324649
+    },
+    "mvdata": [
+      {
+        "id": "10268831",
+        "hash": "381A6A936E36E30727F4982E363D1BDB"
+      }
+    ],
+    "video_info": {
+      "video_id": 10268831,
+      "video_hash": "18AC3C57AB1DD6FBC097CC8764347C21"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 11,
+      "original_index": 11
+    },
+    "album_audio_id": 32029513,
+    "songname": "发如雪",
+    "authors": [
+      {
+        "author_id": 3520,
+        "author_name": "周杰伦"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "1F7E7659B9FFF4FB6F71562A61BBC25F",
+      "duration_128": 299284
+    },
+    "mvdata": [
+      {
+        "id": "2761",
+        "hash": "8EB3790B71337A1639D1219CDC0C6B1A"
+      }
+    ],
+    "video_info": {
+      "video_id": 2761,
+      "video_hash": "7AE3E2309AE6DE1871FC04261EBAC0A6"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 12,
+      "original_index": 12
+    },
+    "album_audio_id": 982481504,
+    "songname": "你走以后我才敢说爱你",
+    "authors": [
+      {
+        "author_id": 23362919,
+        "author_name": "山野葫芦"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "3B58CEEA200F4E76A325B0497E944FCA",
+      "duration_128": 302000
+    },
+    "mvdata": [
+      {
+        "id": "18947659",
+        "hash": "9B8316550B55E3593F8FB11A1280DCA4"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 13,
+      "original_index": 13
+    },
+    "album_audio_id": 32036849,
+    "songname": "연애의 조건 (恋爱的条件)",
+    "authors": [
+      {
+        "author_id": 91411,
+        "author_name": "BESTie"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "FBE0D895B585AFAD693FE42529311608",
+      "duration_128": 192104
+    },
+    "mvdata": [
+      {
+        "id": "107330",
+        "hash": "6AD5BA66C504C8A93C9F4300CE860DCF"
+      }
+    ],
+    "video_info": {
+      "video_id": 107330,
+      "video_hash": "FC90ED6DA63445D1D5CAF592E22767C6"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 14,
+      "original_index": 14
+    },
+    "album_audio_id": 967249675,
+    "songname": "时过境迁",
+    "authors": [
+      {
+        "author_id": 6891977,
+        "author_name": "苏艺馨Chency"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "DB3014A58B305E63F94ECBE4AA8C9AE1",
+      "duration_128": 236000
+    },
+    "mvdata": [
+      {
+        "id": "18547555",
+        "hash": "49BA1C55135ED51D436A95EF88605F38"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 15,
+      "original_index": 15
+    },
+    "album_audio_id": 194253596,
+    "songname": "Call your name (Gv)",
+    "authors": [
+      {
+        "author_id": 819321,
+        "author_name": "澤野弘之"
+      },
+      {
+        "author_id": 186976,
+        "author_name": "R!N/Gemie"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "57EA72A1563336E7F07307898E680FDC",
+      "duration_128": 259760
+    },
+    "mvdata": [
+      {
+        "id": "16548580",
+        "hash": "09F717F6EC77A606183B2628E411F46C"
+      }
+    ],
+    "video_info": {
+      "video_id": 5382216,
+      "video_hash": "11B26A80EF3EBD3292C4DDE3474DD1B5"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 16,
+      "original_index": 16
+    },
+    "album_audio_id": 982952423,
+    "songname": "问漫天的雪",
+    "authors": [
+      {
+        "author_id": 22837363,
+        "author_name": "山月微醺"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "391D5A10A39EB2C29C949800AAB0C7A9",
+      "duration_128": 191000
+    },
+    "mvdata": [
+      {
+        "id": "19322635",
+        "hash": "B3F6FBA6E529C2C331D254C918B30D87"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 17,
+      "original_index": 17
+    },
+    "album_audio_id": 982422648,
+    "songname": "牡丹亭 (白九版)",
+    "authors": [
+      {
+        "author_id": 9987996,
+        "author_name": "浮生生"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "A02D9EEEC358FB33CDD29A4895E6CC34",
+      "duration_128": 182000
+    },
+    "mvdata": [
+      {
+        "id": "18772426",
+        "hash": "051D937FAF0E64D0D507E78D166BE88E"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 18,
+      "original_index": 18
+    },
+    "album_audio_id": 32246707,
+    "songname": "一眼万年",
+    "authors": [
+      {
+        "author_id": 1574,
+        "author_name": "林俊杰"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "11226B371F8AE0D01E4B4FFD6BB44264",
+      "duration_128": 258114
+    },
+    "mvdata": [
+      {
+        "id": "95528",
+        "hash": "434B3AB8613181D761BE23477432670A"
+      }
+    ],
+    "video_info": {
+      "video_id": 95528,
+      "video_hash": "6FA683A75E7BAD32F46BFEB2FDC7FCE6"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 19,
+      "original_index": 19
+    },
+    "album_audio_id": 992245908,
+    "songname": "开口前 (Live)",
+    "authors": [
+      {
+        "author_id": 5785,
+        "author_name": "容祖儿"
+      },
+      {
+        "author_id": 3060,
+        "author_name": "薛之谦"
+      },
+      {
+        "author_id": 169967,
+        "author_name": "周深"
+      },
+      {
+        "author_id": 800156,
+        "author_name": "刘宇宁"
+      },
+      {
+        "author_id": 807261,
+        "author_name": "黄子弘凡"
+      },
+      {
+        "author_id": 748572,
+        "author_name": "希林娜依高"
+      },
+      {
+        "author_id": 771053,
+        "author_name": "陈立农"
+      },
+      {
+        "author_id": 184477,
+        "author_name": "喻言"
+      },
+      {
+        "author_id": 209469,
+        "author_name": "蒋敦豪"
+      },
+      {
+        "author_id": 853522,
+        "author_name": "王一珩OneSD"
+      },
+      {
+        "author_id": 13348284,
+        "author_name": "R.E.D"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "E8438F3C361390A2EE609555F4F19882",
+      "duration_128": 286000
+    },
+    "mvdata": [
+      {
+        "id": "19246265",
+        "hash": "60766CC5771802B1651C8D5CC628322A"
+      }
+    ],
+    "video_info": {
+      "video_id": 19246265,
+      "video_hash": "AF5864C39EBE4A757F8557CEEFED927A"
+    }
+  },
+  {
+    "rank_cid": 201587,
+    "business": {
+      "sort": 20,
+      "original_index": 20
+    },
+    "album_audio_id": 658006082,
+    "songname": "time machine (feat. aren park)(Original Mix)",
+    "authors": [
+      {
+        "author_id": 2346553,
+        "author_name": "mj apanay"
+      },
+      {
+        "author_id": 2346557,
+        "author_name": "aren park"
+      }
+    ],
+    "audio_info": {
+      "hash_128": "6FC23D8694067908061BB145B6DFCB87",
+      "duration_128": 225959
+    },
+    "mvdata": [
+      {
+        "id": "15925096",
+        "hash": "07683E95AC8B7D9BEDE7265235D9F77E"
+      }
+    ],
+    "video_info": {
+      "video_id": 0,
+      "video_hash": ""
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "id": "org.wusing.kugou",
+  "name": "酷狗音乐",
+  "publisher": "WuSing 酷狗音乐 QA",
+  "minSdk": 13,
+  "maxSdk": 13,
+  "entry": "index.js",
+  "clientHeaders": [
+    "mid",
+    "dfid",
+    "clienttime"
+  ],
+  "capabilities": [
+    "search",
+    "prepare",
+    "settings",
+    "singers",
+    "charts",
+    "versions",
+    "trackOfflineSaving",
+    "cursorPaging",
+    "chartDirectoryPaging",
+    "singerSearchCards",
+    "trackDetails",
+    "lyrics",
+    "mediaCandidates",
+    "secureSession"
+  ],
+  "settingsMenu": {
+    "title": "酷狗音乐账号",
+    "value": "账号与登录"
+  },
+  "singerCategories": [
+    {
+      "area": "华语",
+      "label": "华语"
+    },
+    {
+      "area": "欧美",
+      "label": "欧美"
+    },
+    {
+      "type": "男",
+      "label": "男歌手"
+    },
+    {
+      "type": "女",
+      "label": "女歌手"
+    },
+    {
+      "type": "组合",
+      "label": "组合"
+    }
+  ],
+  "versionName": "1.0.0",
+  "versionCode": 10000
+}

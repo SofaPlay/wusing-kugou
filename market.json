@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/@wusing-ktv/song-source-sdk/market.schema.json",
+  "schemaVersion": 1,
+  "slug": "kugou",
+  "type": "song-source",
+  "summary": "搜索酷狗音乐歌曲、浏览歌手和榜单，按账号权益播放音频和 MV。",
+  "author": "WuSing",
+  "tags": [
+    "在线歌源"
+  ],
+  "platforms": [
+    "tv",
+    "server"
+  ],
+  "release": {
+    "fingerprint": "b13b5f018acba2d82d3fbee18d0f5dbee8e4ca6a059a4271a8b5759c69d0d340"
+  }
+}

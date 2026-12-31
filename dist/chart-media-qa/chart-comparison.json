@@ -1,0 +1,2709 @@
+{
+  "observedAt": "2026-12-01T07:31:29.997Z",
+  "source": "kugou",
+  "chartId": "8888",
+  "period": "201587",
+  "total": 500,
+  "pages": [
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 24,
+      "upstream": [
+        {
+          "id": "kugou:audio:990486083",
+          "title": "白日梦醒",
+          "rank": 1
+        },
+        {
+          "id": "kugou:audio:991608746",
+          "title": "再唱梅花谣",
+          "rank": 2
+        },
+        {
+          "id": "kugou:audio:986124019",
+          "title": "慌啥子嘛",
+          "rank": 3
+        },
+        {
+          "id": "kugou:audio:984765950",
+          "title": "窗外的泪光 (窗外照着我的月亮)",
+          "rank": 4
+        },
+        {
+          "id": "kugou:audio:968734427",
+          "title": "慌啥子嘛",
+          "rank": 5
+        },
+        {
+          "id": "kugou:audio:967181113",
+          "title": "北京没有你",
+          "rank": 6
+        },
+        {
+          "id": "kugou:audio:39960424",
+          "title": "天龙八部之宿敌",
+          "rank": 7
+        },
+        {
+          "id": "kugou:audio:983600563",
+          "title": "陪你一起走天涯",
+          "rank": 8
+        },
+        {
+          "id": "kugou:audio:32092078",
+          "title": "我不难过",
+          "rank": 9
+        },
+        {
+          "id": "kugou:audio:32078131",
+          "title": "趁早",
+          "rank": 10
+        },
+        {
+          "id": "kugou:audio:32029513",
+          "title": "发如雪",
+          "rank": 11
+        },
+        {
+          "id": "kugou:audio:982481504",
+          "title": "你走以后我才敢说爱你",
+          "rank": 12
+        },
+        {
+          "id": "kugou:audio:32036849",
+          "title": "연애의 조건 (恋爱的条件)",
+          "rank": 13
+        },
+        {
+          "id": "kugou:audio:967249675",
+          "title": "时过境迁",
+          "rank": 14
+        },
+        {
+          "id": "kugou:audio:194253596",
+          "title": "Call your name (Gv)",
+          "rank": 15
+        },
+        {
+          "id": "kugou:audio:982952423",
+          "title": "问漫天的雪",
+          "rank": 16
+        },
+        {
+          "id": "kugou:audio:982422648",
+          "title": "牡丹亭 (白九版)",
+          "rank": 17
+        },
+        {
+          "id": "kugou:audio:32246707",
+          "title": "一眼万年",
+          "rank": 18
+        },
+        {
+          "id": "kugou:audio:992245908",
+          "title": "开口前 (Live)",
+          "rank": 19
+        },
+        {
+          "id": "kugou:audio:658006082",
+          "title": "time machine (feat. aren park)(Original Mix)",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 23,
+      "upstream": [
+        {
+          "id": "kugou:audio:983706321",
+          "title": "烂奇迹 (不小心惹了上帝)",
+          "rank": 21
+        },
+        {
+          "id": "kugou:audio:988553918",
+          "title": "想你一遍雪落一片 (早知那是最后一面)",
+          "rank": 22
+        },
+        {
+          "id": "kugou:audio:504128408",
+          "title": "愿与愁",
+          "rank": 23
+        },
+        {
+          "id": "kugou:audio:992245872",
+          "title": "临时角色 (Live)",
+          "rank": 24
+        },
+        {
+          "id": "kugou:audio:960566834",
+          "title": "大梦归",
+          "rank": 25
+        },
+        {
+          "id": "kugou:audio:324330202",
+          "title": "主角",
+          "rank": 26
+        },
+        {
+          "id": "kugou:audio:988653916",
+          "title": "回望风雨路",
+          "rank": 27
+        },
+        {
+          "id": "kugou:audio:976121163",
+          "title": "风吹过",
+          "rank": 28
+        },
+        {
+          "id": "kugou:audio:920474385",
+          "title": "甲乙丙丁 (你我怎么两清)",
+          "rank": 29
+        },
+        {
+          "id": "kugou:audio:987458551",
+          "title": "该怎么写我",
+          "rank": 30
+        },
+        {
+          "id": "kugou:audio:989403459",
+          "title": "我心咋能不慌呢",
+          "rank": 31
+        },
+        {
+          "id": "kugou:audio:991168649",
+          "title": "该怎么写我",
+          "rank": 32
+        },
+        {
+          "id": "kugou:audio:947444683",
+          "title": "牡丹亭",
+          "rank": 33
+        },
+        {
+          "id": "kugou:audio:64528854",
+          "title": "我好想你 (苏打绿版)",
+          "rank": 34
+        },
+        {
+          "id": "kugou:audio:582618719",
+          "title": "新·与天齐",
+          "rank": 35
+        },
+        {
+          "id": "kugou:audio:39679370",
+          "title": "我好像在哪见过你",
+          "rank": 36
+        },
+        {
+          "id": "kugou:audio:988671326",
+          "title": "成全",
+          "rank": 37
+        },
+        {
+          "id": "kugou:audio:981112677",
+          "title": "Call your name (混音版)",
+          "rank": 38
+        },
+        {
+          "id": "kugou:audio:978995323",
+          "title": "说好再见却再也不见 (催泪版)",
+          "rank": 39
+        },
+        {
+          "id": "kugou:audio:977343932",
+          "title": "旗帜上的中国",
+          "rank": 40
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 25,
+      "upstream": [
+        {
+          "id": "kugou:audio:965944919",
+          "title": "无奈的思绪",
+          "rank": 41
+        },
+        {
+          "id": "kugou:audio:975120707",
+          "title": "茉茉",
+          "rank": 42
+        },
+        {
+          "id": "kugou:audio:830128954",
+          "title": "我恨明月不照我",
+          "rank": 43
+        },
+        {
+          "id": "kugou:audio:986118615",
+          "title": "譬如我 (枕头下发霉的梦)",
+          "rank": 44
+        },
+        {
+          "id": "kugou:audio:32155790",
+          "title": "幻听",
+          "rank": 45
+        },
+        {
+          "id": "kugou:audio:32068128",
+          "title": "我还想她",
+          "rank": 46
+        },
+        {
+          "id": "kugou:audio:64398731",
+          "title": "기억을 걷는 시간 (游走记忆的时间)",
+          "rank": 47
+        },
+        {
+          "id": "kugou:audio:985923502",
+          "title": "窗外的泪光 (烟嗓版)",
+          "rank": 48
+        },
+        {
+          "id": "kugou:audio:976513932",
+          "title": "慌啥子嘛 (烟嗓版)",
+          "rank": 49
+        },
+        {
+          "id": "kugou:audio:32174484",
+          "title": "泪海",
+          "rank": 50
+        },
+        {
+          "id": "kugou:audio:28125570",
+          "title": "只对你有感觉",
+          "rank": 51
+        },
+        {
+          "id": "kugou:audio:987355523",
+          "title": "不是我不珍惜",
+          "rank": 52
+        },
+        {
+          "id": "kugou:audio:971999407",
+          "title": "隔岸 (女版)",
+          "rank": 53
+        },
+        {
+          "id": "kugou:audio:146415390",
+          "title": "出现又离开 (Live)",
+          "rank": 54
+        },
+        {
+          "id": "kugou:audio:986072042",
+          "title": "恋火的飞蛾",
+          "rank": 55
+        },
+        {
+          "id": "kugou:audio:32147259",
+          "title": "开始懂了",
+          "rank": 56
+        },
+        {
+          "id": "kugou:audio:879490214",
+          "title": "你有没有真的爱过我",
+          "rank": 57
+        },
+        {
+          "id": "kugou:audio:278379330",
+          "title": "不死鸟",
+          "rank": 58
+        },
+        {
+          "id": "kugou:audio:987623730",
+          "title": "北京没有你 (沧桑版)",
+          "rank": 59
+        },
+        {
+          "id": "kugou:audio:68434004",
+          "title": "情歌",
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 28,
+      "upstream": [
+        {
+          "id": "kugou:audio:988744799",
+          "title": "酒千盅 憾无穷",
+          "rank": 61
+        },
+        {
+          "id": "kugou:audio:644833397",
+          "title": "恋人",
+          "rank": 62
+        },
+        {
+          "id": "kugou:audio:65727949",
+          "title": "雨爱",
+          "rank": 63
+        },
+        {
+          "id": "kugou:audio:39929871",
+          "title": "坏女孩",
+          "rank": 64
+        },
+        {
+          "id": "kugou:audio:937298563",
+          "title": "松花",
+          "rank": 65
+        },
+        {
+          "id": "kugou:audio:32165186",
+          "title": "雨过后的风景",
+          "rank": 66
+        },
+        {
+          "id": "kugou:audio:65622639",
+          "title": "认真的雪",
+          "rank": 67
+        },
+        {
+          "id": "kugou:audio:112498535",
+          "title": "谢谢一辈子",
+          "rank": 68
+        },
+        {
+          "id": "kugou:audio:29383287",
+          "title": "失眠",
+          "rank": 69
+        },
+        {
+          "id": "kugou:audio:787064161",
+          "title": "99",
+          "rank": 70
+        },
+        {
+          "id": "kugou:audio:992166619",
+          "title": "祝你一路顺风 (Live)",
+          "rank": 71
+        },
+        {
+          "id": "kugou:audio:723906062",
+          "title": "TAKE ME",
+          "rank": 72
+        },
+        {
+          "id": "kugou:audio:32080845",
+          "title": "黄昏",
+          "rank": 73
+        },
+        {
+          "id": "kugou:audio:991658931",
+          "title": "心动一半",
+          "rank": 74
+        },
+        {
+          "id": "kugou:audio:32125113",
+          "title": "江南",
+          "rank": 75
+        },
+        {
+          "id": "kugou:audio:66483574",
+          "title": "九张机",
+          "rank": 76
+        },
+        {
+          "id": "kugou:audio:32256029",
+          "title": "我怀念的",
+          "rank": 77
+        },
+        {
+          "id": "kugou:audio:37533796",
+          "title": "ありがとう… (谢谢…)",
+          "rank": 78
+        },
+        {
+          "id": "kugou:audio:992245874",
+          "title": "梦游记 (Live)",
+          "rank": 79
+        },
+        {
+          "id": "kugou:audio:985809418",
+          "title": "给孤独的人",
+          "rank": 80
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 27,
+      "upstream": [
+        {
+          "id": "kugou:audio:128180951",
+          "title": "演员",
+          "rank": 81
+        },
+        {
+          "id": "kugou:audio:28569295",
+          "title": "最好的我",
+          "rank": 82
+        },
+        {
+          "id": "kugou:audio:282853454",
+          "title": "落了白",
+          "rank": 83
+        },
+        {
+          "id": "kugou:audio:40008940",
+          "title": "Whatever Happens",
+          "rank": 84
+        },
+        {
+          "id": "kugou:audio:123917478",
+          "title": "素颜",
+          "rank": 85
+        },
+        {
+          "id": "kugou:audio:106813273",
+          "title": "哪里都是你",
+          "rank": 86
+        },
+        {
+          "id": "kugou:audio:985899920",
+          "title": "自己的路自己走",
+          "rank": 87
+        },
+        {
+          "id": "kugou:audio:32100650",
+          "title": "晴天",
+          "rank": 88
+        },
+        {
+          "id": "kugou:audio:39693879",
+          "title": "小半",
+          "rank": 89
+        },
+        {
+          "id": "kugou:audio:989239566",
+          "title": "污点证人 (Live)",
+          "rank": 90
+        },
+        {
+          "id": "kugou:audio:262149668",
+          "title": "隔岸",
+          "rank": 91
+        },
+        {
+          "id": "kugou:audio:32078343",
+          "title": "最佳损友",
+          "rank": 92
+        },
+        {
+          "id": "kugou:audio:39930117",
+          "title": "后来",
+          "rank": 93
+        },
+        {
+          "id": "kugou:audio:32215697",
+          "title": "我们俩",
+          "rank": 94
+        },
+        {
+          "id": "kugou:audio:432094183",
+          "title": "慢冷 (Live)",
+          "rank": 95
+        },
+        {
+          "id": "kugou:audio:32161295",
+          "title": "天黑黑",
+          "rank": 96
+        },
+        {
+          "id": "kugou:audio:853866904",
+          "title": "爱乐之城 (lalaland钢琴间奏)",
+          "rank": 97
+        },
+        {
+          "id": "kugou:audio:32158015",
+          "title": "勇气",
+          "rank": 98
+        },
+        {
+          "id": "kugou:audio:935764415",
+          "title": "山风山风等等我",
+          "rank": 99
+        },
+        {
+          "id": "kugou:audio:32138785",
+          "title": "爱情讯息",
+          "rank": 100
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 27,
+      "upstream": [
+        {
+          "id": "kugou:audio:88079533",
+          "title": "茶汤",
+          "rank": 101
+        },
+        {
+          "id": "kugou:audio:32118015",
+          "title": "偏爱",
+          "rank": 102
+        },
+        {
+          "id": "kugou:audio:32203639",
+          "title": "盛夏的果实",
+          "rank": 103
+        },
+        {
+          "id": "kugou:audio:339415062",
+          "title": "如愿",
+          "rank": 104
+        },
+        {
+          "id": "kugou:audio:39612571",
+          "title": "爱情废柴",
+          "rank": 105
+        },
+        {
+          "id": "kugou:audio:32139781",
+          "title": "传奇",
+          "rank": 106
+        },
+        {
+          "id": "kugou:audio:68426073",
+          "title": "爱错",
+          "rank": 107
+        },
+        {
+          "id": "kugou:audio:27165285",
+          "title": "樱花草",
+          "rank": 108
+        },
+        {
+          "id": "kugou:audio:32125119",
+          "title": "美人鱼",
+          "rank": 109
+        },
+        {
+          "id": "kugou:audio:245730442",
+          "title": "我爱你",
+          "rank": 110
+        },
+        {
+          "id": "kugou:audio:977523990",
+          "title": "为你而来",
+          "rank": 111
+        },
+        {
+          "id": "kugou:audio:32068125",
+          "title": "Always Online",
+          "rank": 112
+        },
+        {
+          "id": "kugou:audio:32078266",
+          "title": "遇见",
+          "rank": 113
+        },
+        {
+          "id": "kugou:audio:979582423",
+          "title": "Call your name (混音力气Remix)",
+          "rank": 114
+        },
+        {
+          "id": "kugou:audio:981116540",
+          "title": "Hong Kong (feat. 王菲季候风)",
+          "rank": 115
+        },
+        {
+          "id": "kugou:audio:983190426",
+          "title": "为证共此生",
+          "rank": 116
+        },
+        {
+          "id": "kugou:audio:987846851",
+          "title": "白日梦醒",
+          "rank": 117
+        },
+        {
+          "id": "kugou:audio:677606771",
+          "title": "落花雨 (尘飞舞缓落旧纸扇)",
+          "rank": 118
+        },
+        {
+          "id": "kugou:audio:68429292",
+          "title": "我是真的爱上你",
+          "rank": 119
+        },
+        {
+          "id": "kugou:audio:855779725",
+          "title": "人生路漫漫",
+          "rank": 120
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 28,
+      "upstream": [
+        {
+          "id": "kugou:audio:27622011",
+          "title": "我知道",
+          "rank": 121
+        },
+        {
+          "id": "kugou:audio:960357960",
+          "title": "Moonride",
+          "rank": 122
+        },
+        {
+          "id": "kugou:audio:991658952",
+          "title": "25°C",
+          "rank": 123
+        },
+        {
+          "id": "kugou:audio:32208363",
+          "title": "Letting Go",
+          "rank": 124
+        },
+        {
+          "id": "kugou:audio:699686137",
+          "title": "茶花开了",
+          "rank": 125
+        },
+        {
+          "id": "kugou:audio:53467895",
+          "title": "下完这场雨",
+          "rank": 126
+        },
+        {
+          "id": "kugou:audio:322374110",
+          "title": "Lonely",
+          "rank": 127
+        },
+        {
+          "id": "kugou:audio:948909540",
+          "title": "如果累了就回故乡 (少年版)",
+          "rank": 128
+        },
+        {
+          "id": "kugou:audio:963012014",
+          "title": "我听人说思念像风一样 (宿命版)",
+          "rank": 129
+        },
+        {
+          "id": "kugou:audio:109782554",
+          "title": "陷阱",
+          "rank": 130
+        },
+        {
+          "id": "kugou:audio:68434119",
+          "title": "失忆",
+          "rank": 131
+        },
+        {
+          "id": "kugou:audio:32157563",
+          "title": "如果当时",
+          "rank": 132
+        },
+        {
+          "id": "kugou:audio:63603775",
+          "title": "等一分钟",
+          "rank": 133
+        },
+        {
+          "id": "kugou:audio:27531637",
+          "title": "遗失的心跳",
+          "rank": 134
+        },
+        {
+          "id": "kugou:audio:108092291",
+          "title": "你走",
+          "rank": 135
+        },
+        {
+          "id": "kugou:audio:883803306",
+          "title": "玻璃",
+          "rank": 136
+        },
+        {
+          "id": "kugou:audio:32111445",
+          "title": "心墙",
+          "rank": 137
+        },
+        {
+          "id": "kugou:audio:32238253",
+          "title": "红尘客栈",
+          "rank": 138
+        },
+        {
+          "id": "kugou:audio:32179991",
+          "title": "背对背拥抱",
+          "rank": 139
+        },
+        {
+          "id": "kugou:audio:32218352",
+          "title": "青花瓷",
+          "rank": 140
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 24,
+      "upstream": [
+        {
+          "id": "kugou:audio:990768486",
+          "title": "不是我不珍惜 (烟嗓女版)",
+          "rank": 141
+        },
+        {
+          "id": "kugou:audio:39674329",
+          "title": "We Don't Talk Anymore (Mr. Collipark Remix)",
+          "rank": 142
+        },
+        {
+          "id": "kugou:audio:983775667",
+          "title": "窝囊的前半生 (冷崩以冷崩)",
+          "rank": 143
+        },
+        {
+          "id": "kugou:audio:992358532",
+          "title": "没烦恼 (天大的事慢慢说)",
+          "rank": 144
+        },
+        {
+          "id": "kugou:audio:32204446",
+          "title": "红色高跟鞋",
+          "rank": 145
+        },
+        {
+          "id": "kugou:audio:436369982",
+          "title": "我记得",
+          "rank": 146
+        },
+        {
+          "id": "kugou:audio:32155307",
+          "title": "海阔天空",
+          "rank": 147
+        },
+        {
+          "id": "kugou:audio:982924643",
+          "title": "你还是从前的你吗 (乡野对唱版)",
+          "rank": 148
+        },
+        {
+          "id": "kugou:audio:32075931",
+          "title": "爱，请问怎么走",
+          "rank": 149
+        },
+        {
+          "id": "kugou:audio:976597332",
+          "title": "你说会爱我到永远 (对唱版)",
+          "rank": 150
+        },
+        {
+          "id": "kugou:audio:39931399",
+          "title": "人间",
+          "rank": 151
+        },
+        {
+          "id": "kugou:audio:963534469",
+          "title": "别等来年别等来生 (墙角的花)",
+          "rank": 152
+        },
+        {
+          "id": "kugou:audio:32185522",
+          "title": "富士山下",
+          "rank": 153
+        },
+        {
+          "id": "kugou:audio:32154643",
+          "title": "一直很安静",
+          "rank": 154
+        },
+        {
+          "id": "kugou:audio:32042824",
+          "title": "兰亭序",
+          "rank": 155
+        },
+        {
+          "id": "kugou:audio:32157564",
+          "title": "多余的解释",
+          "rank": 156
+        },
+        {
+          "id": "kugou:audio:32157565",
+          "title": "有何不可",
+          "rank": 157
+        },
+        {
+          "id": "kugou:audio:590964610",
+          "title": "唯一",
+          "rank": 158
+        },
+        {
+          "id": "kugou:audio:247750656",
+          "title": "雪下的时候",
+          "rank": 159
+        },
+        {
+          "id": "kugou:audio:32068120",
+          "title": "不潮不用花钱",
+          "rank": 160
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 28,
+      "upstream": [
+        {
+          "id": "kugou:audio:984773047",
+          "title": "Kiss My Soul (I want you kiss kiss)",
+          "rank": 161
+        },
+        {
+          "id": "kugou:audio:654740522",
+          "title": "淋一场雨",
+          "rank": 162
+        },
+        {
+          "id": "kugou:audio:32085003",
+          "title": "特别的人",
+          "rank": 163
+        },
+        {
+          "id": "kugou:audio:32210981",
+          "title": "安和桥",
+          "rank": 164
+        },
+        {
+          "id": "kugou:audio:990768124",
+          "title": "白头的誓言",
+          "rank": 165
+        },
+        {
+          "id": "kugou:audio:919536809",
+          "title": "回到你身边 (让你知道)",
+          "rank": 166
+        },
+        {
+          "id": "kugou:audio:28027190",
+          "title": "IF YOU",
+          "rank": 167
+        },
+        {
+          "id": "kugou:audio:32029516",
+          "title": "枫",
+          "rank": 168
+        },
+        {
+          "id": "kugou:audio:32040900",
+          "title": "光辉岁月",
+          "rank": 169
+        },
+        {
+          "id": "kugou:audio:988920406",
+          "title": "为什么你不在 (女版)",
+          "rank": 170
+        },
+        {
+          "id": "kugou:audio:112600685",
+          "title": "两个我们",
+          "rank": 171
+        },
+        {
+          "id": "kugou:audio:28094458",
+          "title": "此生不换",
+          "rank": 172
+        },
+        {
+          "id": "kugou:audio:32176404",
+          "title": "带我走",
+          "rank": 173
+        },
+        {
+          "id": "kugou:audio:28265300",
+          "title": "情雪",
+          "rank": 174
+        },
+        {
+          "id": "kugou:audio:976573799",
+          "title": "人生一场渡",
+          "rank": 175
+        },
+        {
+          "id": "kugou:audio:137077735",
+          "title": "老男孩",
+          "rank": 176
+        },
+        {
+          "id": "kugou:audio:39541135",
+          "title": "不该 (with aMEI)",
+          "rank": 177
+        },
+        {
+          "id": "kugou:audio:992166617",
+          "title": "雨爱 (Live)",
+          "rank": 178
+        },
+        {
+          "id": "kugou:audio:32164767",
+          "title": "童话",
+          "rank": 179
+        },
+        {
+          "id": "kugou:audio:32042828",
+          "title": "稻香",
+          "rank": 180
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 28,
+      "upstream": [
+        {
+          "id": "kugou:audio:27753093",
+          "title": "爱有奇迹",
+          "rank": 181
+        },
+        {
+          "id": "kugou:audio:32042819",
+          "title": "给我一首歌的时间",
+          "rank": 182
+        },
+        {
+          "id": "kugou:audio:53004672",
+          "title": "舍得",
+          "rank": 183
+        },
+        {
+          "id": "kugou:audio:32029511",
+          "title": "夜曲",
+          "rank": 184
+        },
+        {
+          "id": "kugou:audio:949622353",
+          "title": "你不该权衡利弊",
+          "rank": 185
+        },
+        {
+          "id": "kugou:audio:277671328",
+          "title": "灰色轨迹",
+          "rank": 186
+        },
+        {
+          "id": "kugou:audio:247278876",
+          "title": "有些",
+          "rank": 187
+        },
+        {
+          "id": "kugou:audio:32018561",
+          "title": "好想再爱你",
+          "rank": 188
+        },
+        {
+          "id": "kugou:audio:987653278",
+          "title": "风比往年更凛冽 (想见的人不能再见)",
+          "rank": 189
+        },
+        {
+          "id": "kugou:audio:866393727",
+          "title": "顺流逆流 (烟嗓女版)",
+          "rank": 190
+        },
+        {
+          "id": "kugou:audio:977497245",
+          "title": "请不要一时兴起",
+          "rank": 191
+        },
+        {
+          "id": "kugou:audio:987557633",
+          "title": "窗外的泪光 (大莉现场版)",
+          "rank": 192
+        },
+        {
+          "id": "kugou:audio:28483095",
+          "title": "Only One",
+          "rank": 193
+        },
+        {
+          "id": "kugou:audio:32105156",
+          "title": "至少还有你",
+          "rank": 194
+        },
+        {
+          "id": "kugou:audio:341649525",
+          "title": "戒烟",
+          "rank": 195
+        },
+        {
+          "id": "kugou:audio:719988042",
+          "title": "第57次取消发送",
+          "rank": 196
+        },
+        {
+          "id": "kugou:audio:992158073",
+          "title": "人质宝贝",
+          "rank": 197
+        },
+        {
+          "id": "kugou:audio:32144422",
+          "title": "搁浅",
+          "rank": 198
+        },
+        {
+          "id": "kugou:audio:963769012",
+          "title": "自由的你",
+          "rank": 199
+        },
+        {
+          "id": "kugou:audio:272095611",
+          "title": "刻在我心底的名字",
+          "rank": 200
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 25,
+      "upstream": [
+        {
+          "id": "kugou:audio:39931556",
+          "title": "会呼吸的痛",
+          "rank": 201
+        },
+        {
+          "id": "kugou:audio:965636767",
+          "title": "慢红尘 (微醺版)",
+          "rank": 202
+        },
+        {
+          "id": "kugou:audio:64473829",
+          "title": "退后",
+          "rank": 203
+        },
+        {
+          "id": "kugou:audio:986465170",
+          "title": "你别害怕就往前走",
+          "rank": 204
+        },
+        {
+          "id": "kugou:audio:979544613",
+          "title": "慢倍速",
+          "rank": 205
+        },
+        {
+          "id": "kugou:audio:905605775",
+          "title": "黄昏 (纵然青丝如霜)(R&B版)",
+          "rank": 206
+        },
+        {
+          "id": "kugou:audio:68429576",
+          "title": "再见太难",
+          "rank": 207
+        },
+        {
+          "id": "kugou:audio:424614751",
+          "title": "等你下课 (with 杨瑞代)",
+          "rank": 208
+        },
+        {
+          "id": "kugou:audio:32033313",
+          "title": "太聪明",
+          "rank": 209
+        },
+        {
+          "id": "kugou:audio:983026143",
+          "title": "情根儿",
+          "rank": 210
+        },
+        {
+          "id": "kugou:audio:62478042",
+          "title": "七天",
+          "rank": 211
+        },
+        {
+          "id": "kugou:audio:963186892",
+          "title": "山火谣 (你看着我别走开)",
+          "rank": 212
+        },
+        {
+          "id": "kugou:audio:891840284",
+          "title": "梦哑",
+          "rank": 213
+        },
+        {
+          "id": "kugou:audio:160227664",
+          "title": "我走后",
+          "rank": 214
+        },
+        {
+          "id": "kugou:audio:843222805",
+          "title": "人间共鸣",
+          "rank": 215
+        },
+        {
+          "id": "kugou:audio:32042280",
+          "title": "其实",
+          "rank": 216
+        },
+        {
+          "id": "kugou:audio:802303745",
+          "title": "左转灯 (1000 Times +1)",
+          "rank": 217
+        },
+        {
+          "id": "kugou:audio:434773315",
+          "title": "IVORY TOWER (feat. SennaRin)",
+          "rank": 218
+        },
+        {
+          "id": "kugou:audio:979667713",
+          "title": "季候风",
+          "rank": 219
+        },
+        {
+          "id": "kugou:audio:32157531",
+          "title": "猜不透",
+          "rank": 220
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 29,
+      "upstream": [
+        {
+          "id": "kugou:audio:569907613",
+          "title": "碎碎念",
+          "rank": 221
+        },
+        {
+          "id": "kugou:audio:971761038",
+          "title": "偏偏在错的时光爱你 (深情版)",
+          "rank": 222
+        },
+        {
+          "id": "kugou:audio:965370298",
+          "title": "红尘误此生",
+          "rank": 223
+        },
+        {
+          "id": "kugou:audio:32088175",
+          "title": "你瞒我瞒",
+          "rank": 224
+        },
+        {
+          "id": "kugou:audio:53859704",
+          "title": "繁花",
+          "rank": 225
+        },
+        {
+          "id": "kugou:audio:38219191",
+          "title": "Creepin' up on You",
+          "rank": 226
+        },
+        {
+          "id": "kugou:audio:953880788",
+          "title": "如果累了就回故乡 (微醺版)",
+          "rank": 227
+        },
+        {
+          "id": "kugou:audio:476009750",
+          "title": "寻常岁月诗",
+          "rank": 228
+        },
+        {
+          "id": "kugou:audio:32147250",
+          "title": "一样的月光",
+          "rank": 229
+        },
+        {
+          "id": "kugou:audio:39612569",
+          "title": "告白气球",
+          "rank": 230
+        },
+        {
+          "id": "kugou:audio:984968583",
+          "title": "无中生有 Ex Nihilo",
+          "rank": 231
+        },
+        {
+          "id": "kugou:audio:288019985",
+          "title": "天外来物",
+          "rank": 232
+        },
+        {
+          "id": "kugou:audio:985098056",
+          "title": "小熊 (请你抱着我抱着我)",
+          "rank": 233
+        },
+        {
+          "id": "kugou:audio:27783247",
+          "title": "可惜没如果",
+          "rank": 234
+        },
+        {
+          "id": "kugou:audio:963157939",
+          "title": "夜间巡航 (忧郁版)",
+          "rank": 235
+        },
+        {
+          "id": "kugou:audio:40242122",
+          "title": "That Girl",
+          "rank": 236
+        },
+        {
+          "id": "kugou:audio:32144418",
+          "title": "七里香",
+          "rank": 237
+        },
+        {
+          "id": "kugou:audio:56718839",
+          "title": "勋章",
+          "rank": 238
+        },
+        {
+          "id": "kugou:audio:312274678",
+          "title": "不遗憾",
+          "rank": 239
+        },
+        {
+          "id": "kugou:audio:985210313",
+          "title": "Light the night (点亮夜晚)",
+          "rank": 240
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 24,
+      "upstream": [
+        {
+          "id": "kugou:audio:252764620",
+          "title": "不懂事",
+          "rank": 241
+        },
+        {
+          "id": "kugou:audio:249125712",
+          "title": "离开我的依赖",
+          "rank": 242
+        },
+        {
+          "id": "kugou:audio:105017519",
+          "title": "体面",
+          "rank": 243
+        },
+        {
+          "id": "kugou:audio:977441186",
+          "title": "La La Land (钢琴律动版)",
+          "rank": 244
+        },
+        {
+          "id": "kugou:audio:251721168",
+          "title": "可不可以",
+          "rank": 245
+        },
+        {
+          "id": "kugou:audio:346984421",
+          "title": "指纹",
+          "rank": 246
+        },
+        {
+          "id": "kugou:audio:102925093",
+          "title": "暧昧",
+          "rank": 247
+        },
+        {
+          "id": "kugou:audio:987623588",
+          "title": "我们都挺好",
+          "rank": 248
+        },
+        {
+          "id": "kugou:audio:710633877",
+          "title": "茶花开了，该回家了",
+          "rank": 249
+        },
+        {
+          "id": "kugou:audio:32138888",
+          "title": "冻结",
+          "rank": 250
+        },
+        {
+          "id": "kugou:audio:64205052",
+          "title": "该死的温柔",
+          "rank": 251
+        },
+        {
+          "id": "kugou:audio:40289835",
+          "title": "十年",
+          "rank": 252
+        },
+        {
+          "id": "kugou:audio:281889822",
+          "title": "失控",
+          "rank": 253
+        },
+        {
+          "id": "kugou:audio:980055428",
+          "title": "卡农to me (最重要的是自己开心)",
+          "rank": 254
+        },
+        {
+          "id": "kugou:audio:28188118",
+          "title": "Call You Tonight",
+          "rank": 255
+        },
+        {
+          "id": "kugou:audio:32133827",
+          "title": "阴天",
+          "rank": 256
+        },
+        {
+          "id": "kugou:audio:88156227",
+          "title": "春娇与志明",
+          "rank": 257
+        },
+        {
+          "id": "kugou:audio:980579861",
+          "title": "雪化作泪滴",
+          "rank": 258
+        },
+        {
+          "id": "kugou:audio:939233048",
+          "title": "牵丝戏 (烟嗓女版)",
+          "rank": 259
+        },
+        {
+          "id": "kugou:audio:32036964",
+          "title": "命运",
+          "rank": 260
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 27,
+      "upstream": [
+        {
+          "id": "kugou:audio:639236215",
+          "title": "沦陷",
+          "rank": 261
+        },
+        {
+          "id": "kugou:audio:358221756",
+          "title": "无名的人",
+          "rank": 262
+        },
+        {
+          "id": "kugou:audio:107115213",
+          "title": "Wonderful U (Demo Version)",
+          "rank": 263
+        },
+        {
+          "id": "kugou:audio:280084160",
+          "title": "夏夜最后的烟火",
+          "rank": 264
+        },
+        {
+          "id": "kugou:audio:136118692",
+          "title": "那时雨",
+          "rank": 265
+        },
+        {
+          "id": "kugou:audio:539201419",
+          "title": "来不及爱你",
+          "rank": 266
+        },
+        {
+          "id": "kugou:audio:983194506",
+          "title": "DEPENDS",
+          "rank": 267
+        },
+        {
+          "id": "kugou:audio:228558142",
+          "title": "有我呢",
+          "rank": 268
+        },
+        {
+          "id": "kugou:audio:883499837",
+          "title": "岁月如笔写春秋",
+          "rank": 269
+        },
+        {
+          "id": "kugou:audio:38220414",
+          "title": "Talking to the Moon",
+          "rank": 270
+        },
+        {
+          "id": "kugou:audio:988615202",
+          "title": "想你一遍雪落一片 (都说冬天适合想念)",
+          "rank": 271
+        },
+        {
+          "id": "kugou:audio:985037196",
+          "title": "江湖情难了 (Remix)",
+          "rank": 272
+        },
+        {
+          "id": "kugou:audio:986377280",
+          "title": "风走云走你也走 (烟嗓女版)",
+          "rank": 273
+        },
+        {
+          "id": "kugou:audio:990989063",
+          "title": "传奇 (弦乐版)",
+          "rank": 274
+        },
+        {
+          "id": "kugou:audio:32143092",
+          "title": "千千阕歌",
+          "rank": 275
+        },
+        {
+          "id": "kugou:audio:32443094",
+          "title": "不将就",
+          "rank": 276
+        },
+        {
+          "id": "kugou:audio:63593884",
+          "title": "Dear John",
+          "rank": 277
+        },
+        {
+          "id": "kugou:audio:40232333",
+          "title": "疑心病",
+          "rank": 278
+        },
+        {
+          "id": "kugou:audio:982111052",
+          "title": "情话Butterflies",
+          "rank": 279
+        },
+        {
+          "id": "kugou:audio:346168941",
+          "title": "如果可以",
+          "rank": 280
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 34,
+      "upstream": [
+        {
+          "id": "kugou:audio:32028729",
+          "title": "烟花易冷",
+          "rank": 281
+        },
+        {
+          "id": "kugou:audio:581352708",
+          "title": "圣诞星 (feat. 杨瑞代)",
+          "rank": 282
+        },
+        {
+          "id": "kugou:audio:32243280",
+          "title": "过火",
+          "rank": 283
+        },
+        {
+          "id": "kugou:audio:32186878",
+          "title": "我的秘密",
+          "rank": 284
+        },
+        {
+          "id": "kugou:audio:39558049",
+          "title": "难念的经",
+          "rank": 285
+        },
+        {
+          "id": "kugou:audio:32032330",
+          "title": "传奇",
+          "rank": 286
+        },
+        {
+          "id": "kugou:audio:31929211",
+          "title": "半壶纱",
+          "rank": 287
+        },
+        {
+          "id": "kugou:audio:602519940",
+          "title": "冷夜",
+          "rank": 288
+        },
+        {
+          "id": "kugou:audio:32218359",
+          "title": "最长的电影",
+          "rank": 289
+        },
+        {
+          "id": "kugou:audio:984586976",
+          "title": "慌啥子嘛 (洒脱版)",
+          "rank": 290
+        },
+        {
+          "id": "kugou:audio:28229621",
+          "title": "半点心",
+          "rank": 291
+        },
+        {
+          "id": "kugou:audio:962583430",
+          "title": "静待清光",
+          "rank": 292
+        },
+        {
+          "id": "kugou:audio:101837910",
+          "title": "一场游戏一场梦",
+          "rank": 293
+        },
+        {
+          "id": "kugou:audio:272870365",
+          "title": "起风了",
+          "rank": 294
+        },
+        {
+          "id": "kugou:audio:32042823",
+          "title": "说好的幸福呢",
+          "rank": 295
+        },
+        {
+          "id": "kugou:audio:583136855",
+          "title": "秋天不回来",
+          "rank": 296
+        },
+        {
+          "id": "kugou:audio:32028728",
+          "title": "说了再见",
+          "rank": 297
+        },
+        {
+          "id": "kugou:audio:977871947",
+          "title": "你的不经意",
+          "rank": 298
+        },
+        {
+          "id": "kugou:audio:40118502",
+          "title": "成都",
+          "rank": 299
+        },
+        {
+          "id": "kugou:audio:53768653",
+          "title": "玫瑰花的葬礼",
+          "rank": 300
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 30,
+      "upstream": [
+        {
+          "id": "kugou:audio:32078805",
+          "title": "Angel",
+          "rank": 301
+        },
+        {
+          "id": "kugou:audio:32218354",
+          "title": "蒲公英的约定",
+          "rank": 302
+        },
+        {
+          "id": "kugou:audio:28287132",
+          "title": "牵丝戏",
+          "rank": 303
+        },
+        {
+          "id": "kugou:audio:985386148",
+          "title": "大漠里的沙",
+          "rank": 304
+        },
+        {
+          "id": "kugou:audio:390275141",
+          "title": "春泥",
+          "rank": 305
+        },
+        {
+          "id": "kugou:audio:29860450",
+          "title": "恶作剧",
+          "rank": 306
+        },
+        {
+          "id": "kugou:audio:992168187",
+          "title": "花香 (Live)",
+          "rank": 307
+        },
+        {
+          "id": "kugou:audio:32043318",
+          "title": "青花",
+          "rank": 308
+        },
+        {
+          "id": "kugou:audio:987289904",
+          "title": "慌啥子嘛 (合唱版)",
+          "rank": 309
+        },
+        {
+          "id": "kugou:audio:53859702",
+          "title": "三生三世",
+          "rank": 310
+        },
+        {
+          "id": "kugou:audio:40289878",
+          "title": "我们的歌",
+          "rank": 311
+        },
+        {
+          "id": "kugou:audio:64552660",
+          "title": "爱如潮水",
+          "rank": 312
+        },
+        {
+          "id": "kugou:audio:32114493",
+          "title": "泡沫",
+          "rank": 313
+        },
+        {
+          "id": "kugou:audio:990811210",
+          "title": "Namuuhan",
+          "rank": 314
+        },
+        {
+          "id": "kugou:audio:33114654",
+          "title": "我乘着风飞过来",
+          "rank": 315
+        },
+        {
+          "id": "kugou:audio:776042250",
+          "title": "野心家",
+          "rank": 316
+        },
+        {
+          "id": "kugou:audio:982926692",
+          "title": "果妈摇3.0 (动感摇版)",
+          "rank": 317
+        },
+        {
+          "id": "kugou:audio:32195964",
+          "title": "相见恨晚",
+          "rank": 318
+        },
+        {
+          "id": "kugou:audio:106228683",
+          "title": "咏春",
+          "rank": 319
+        },
+        {
+          "id": "kugou:audio:741728894",
+          "title": "谁的人生能够没有遗憾",
+          "rank": 320
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 31,
+      "upstream": [
+        {
+          "id": "kugou:audio:27740801",
+          "title": "BRE@TH//LESS",
+          "rank": 321
+        },
+        {
+          "id": "kugou:audio:983682185",
+          "title": "燃 (Live)",
+          "rank": 322
+        },
+        {
+          "id": "kugou:audio:39931127",
+          "title": "Baby",
+          "rank": 323
+        },
+        {
+          "id": "kugou:audio:802708484",
+          "title": "Take me hand",
+          "rank": 324
+        },
+        {
+          "id": "kugou:audio:985519658",
+          "title": "浪人琵琶 (我的思念似六月里的小雨)",
+          "rank": 325
+        },
+        {
+          "id": "kugou:audio:32028734",
+          "title": "我落泪情绪零碎",
+          "rank": 326
+        },
+        {
+          "id": "kugou:audio:61700953",
+          "title": "多远都要在一起",
+          "rank": 327
+        },
+        {
+          "id": "kugou:audio:105884474",
+          "title": "最美的期待",
+          "rank": 328
+        },
+        {
+          "id": "kugou:audio:64488920",
+          "title": "冲动的惩罚",
+          "rank": 329
+        },
+        {
+          "id": "kugou:audio:959531856",
+          "title": "No photo of you left to survey (二十岁的某一天英文版)",
+          "rank": 330
+        },
+        {
+          "id": "kugou:audio:540243923",
+          "title": "天际",
+          "rank": 331
+        },
+        {
+          "id": "kugou:audio:28019902",
+          "title": "年轮",
+          "rank": 332
+        },
+        {
+          "id": "kugou:audio:988572353",
+          "title": "我的爱还没有结束 (韩语版)",
+          "rank": 333
+        },
+        {
+          "id": "kugou:audio:32042275",
+          "title": "你还要我怎样",
+          "rank": 334
+        },
+        {
+          "id": "kugou:audio:857428655",
+          "title": "Fever Pitch",
+          "rank": 335
+        },
+        {
+          "id": "kugou:audio:962442771",
+          "title": "秋风一吹又老一岁 (女版烟嗓)",
+          "rank": 336
+        },
+        {
+          "id": "kugou:audio:38249990",
+          "title": "最后一页",
+          "rank": 337
+        },
+        {
+          "id": "kugou:audio:110800468",
+          "title": "年少有为",
+          "rank": 338
+        },
+        {
+          "id": "kugou:audio:39590741",
+          "title": "一路向北",
+          "rank": 339
+        },
+        {
+          "id": "kugou:audio:32153637",
+          "title": "不得不爱",
+          "rank": 340
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 27,
+      "upstream": [
+        {
+          "id": "kugou:audio:987290446",
+          "title": "铁血丹心 (烟嗓版)",
+          "rank": 341
+        },
+        {
+          "id": "kugou:audio:89488966",
+          "title": "在你的身边",
+          "rank": 342
+        },
+        {
+          "id": "kugou:audio:64531905",
+          "title": "反方向的钟",
+          "rank": 343
+        },
+        {
+          "id": "kugou:audio:986413670",
+          "title": "卦卦都是她 (国风版)",
+          "rank": 344
+        },
+        {
+          "id": "kugou:audio:64539701",
+          "title": "하루하루 (一天一天)",
+          "rank": 345
+        },
+        {
+          "id": "kugou:audio:872276473",
+          "title": "谁 (男女扎心合唱)",
+          "rank": 346
+        },
+        {
+          "id": "kugou:audio:991342146",
+          "title": "慢倍速",
+          "rank": 347
+        },
+        {
+          "id": "kugou:audio:988553927",
+          "title": "相逢难相依 (失去你该怎么熬过)",
+          "rank": 348
+        },
+        {
+          "id": "kugou:audio:32062064",
+          "title": "好久不见",
+          "rank": 349
+        },
+        {
+          "id": "kugou:audio:108723418",
+          "title": "同花顺",
+          "rank": 350
+        },
+        {
+          "id": "kugou:audio:32089443",
+          "title": "你就不要想起我",
+          "rank": 351
+        },
+        {
+          "id": "kugou:audio:32075079",
+          "title": "星月神话",
+          "rank": 352
+        },
+        {
+          "id": "kugou:audio:982467027",
+          "title": "唯你真 (乡野版)",
+          "rank": 353
+        },
+        {
+          "id": "kugou:audio:32138782",
+          "title": "下一个天亮",
+          "rank": 354
+        },
+        {
+          "id": "kugou:audio:387566355",
+          "title": "他真的对你好吗",
+          "rank": 355
+        },
+        {
+          "id": "kugou:audio:28149296",
+          "title": "你不要那样看着我的眼睛",
+          "rank": 356
+        },
+        {
+          "id": "kugou:audio:281425422",
+          "title": "茫",
+          "rank": 357
+        },
+        {
+          "id": "kugou:audio:60586340",
+          "title": "讲不出再见",
+          "rank": 358
+        },
+        {
+          "id": "kugou:audio:940026072",
+          "title": "像我这样爱你的人",
+          "rank": 359
+        },
+        {
+          "id": "kugou:audio:32027745",
+          "title": "爱在西元前",
+          "rank": 360
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 21,
+      "upstream": [
+        {
+          "id": "kugou:audio:32145649",
+          "title": "麦恩莉",
+          "rank": 361
+        },
+        {
+          "id": "kugou:audio:28437596",
+          "title": "Cry For Me (feat. Ami)",
+          "rank": 362
+        },
+        {
+          "id": "kugou:audio:783570698",
+          "title": "暗恋过 结局呢",
+          "rank": 363
+        },
+        {
+          "id": "kugou:audio:32218356",
+          "title": "我不配",
+          "rank": 364
+        },
+        {
+          "id": "kugou:audio:32046353",
+          "title": "红豆",
+          "rank": 365
+        },
+        {
+          "id": "kugou:audio:973832747",
+          "title": "花心 (烟嗓女版)",
+          "rank": 366
+        },
+        {
+          "id": "kugou:audio:749944444",
+          "title": "颜色",
+          "rank": 367
+        },
+        {
+          "id": "kugou:audio:987293350",
+          "title": "慌啥子嘛 (烟嗓女版)",
+          "rank": 368
+        },
+        {
+          "id": "kugou:audio:992384501",
+          "title": "巷口",
+          "rank": 369
+        },
+        {
+          "id": "kugou:audio:826210270",
+          "title": "琵琶曲",
+          "rank": 370
+        },
+        {
+          "id": "kugou:audio:32062201",
+          "title": "没那么简单",
+          "rank": 371
+        },
+        {
+          "id": "kugou:audio:987270926",
+          "title": "你走",
+          "rank": 372
+        },
+        {
+          "id": "kugou:audio:951148771",
+          "title": "慢品人间烟火气 (微醺版)",
+          "rank": 373
+        },
+        {
+          "id": "kugou:audio:979575140",
+          "title": "上岸",
+          "rank": 374
+        },
+        {
+          "id": "kugou:audio:32246706",
+          "title": "当你",
+          "rank": 375
+        },
+        {
+          "id": "kugou:audio:983860444",
+          "title": "北京没有你 (黑人版)",
+          "rank": 376
+        },
+        {
+          "id": "kugou:audio:986012371",
+          "title": "愿我不染世间愁",
+          "rank": 377
+        },
+        {
+          "id": "kugou:audio:982439478",
+          "title": "故乡的月 (替我看看我的爹娘)",
+          "rank": 378
+        },
+        {
+          "id": "kugou:audio:251895068",
+          "title": "写给黄淮 (Live)",
+          "rank": 379
+        },
+        {
+          "id": "kugou:audio:136478632",
+          "title": "Beauty And A Beat",
+          "rank": 380
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 27,
+      "upstream": [
+        {
+          "id": "kugou:audio:89889092",
+          "title": "空心",
+          "rank": 381
+        },
+        {
+          "id": "kugou:audio:28180741",
+          "title": "Alive",
+          "rank": 382
+        },
+        {
+          "id": "kugou:audio:942855406",
+          "title": "我听人说思念像风一样",
+          "rank": 383
+        },
+        {
+          "id": "kugou:audio:983545030",
+          "title": "烂奇迹 (原声男版)",
+          "rank": 384
+        },
+        {
+          "id": "kugou:audio:531460390",
+          "title": "瞬",
+          "rank": 385
+        },
+        {
+          "id": "kugou:audio:64473835",
+          "title": "千里之外",
+          "rank": 386
+        },
+        {
+          "id": "kugou:audio:40288371",
+          "title": "不能说的秘密",
+          "rank": 387
+        },
+        {
+          "id": "kugou:audio:53214003",
+          "title": "光年之外",
+          "rank": 388
+        },
+        {
+          "id": "kugou:audio:990806558",
+          "title": "晚风",
+          "rank": 389
+        },
+        {
+          "id": "kugou:audio:953314043",
+          "title": "短发女孩 (她留短发淡的妆)",
+          "rank": 390
+        },
+        {
+          "id": "kugou:audio:966057533",
+          "title": "别等来年别等来生 (烟嗓男版)",
+          "rank": 391
+        },
+        {
+          "id": "kugou:audio:39831051",
+          "title": "女孩",
+          "rank": 392
+        },
+        {
+          "id": "kugou:audio:268299517",
+          "title": "明天过后",
+          "rank": 393
+        },
+        {
+          "id": "kugou:audio:32060878",
+          "title": "忘了你忘了我",
+          "rank": 394
+        },
+        {
+          "id": "kugou:audio:32141662",
+          "title": "真的爱你",
+          "rank": 395
+        },
+        {
+          "id": "kugou:audio:32148076",
+          "title": "饿狼传说",
+          "rank": 396
+        },
+        {
+          "id": "kugou:audio:235182933",
+          "title": "刀剑如梦",
+          "rank": 397
+        },
+        {
+          "id": "kugou:audio:64536414",
+          "title": "거짓말 (谎言)",
+          "rank": 398
+        },
+        {
+          "id": "kugou:audio:39568587",
+          "title": "阳光下的星星",
+          "rank": 399
+        },
+        {
+          "id": "kugou:audio:990405978",
+          "title": "别再说我们只是过客",
+          "rank": 400
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 27,
+      "upstream": [
+        {
+          "id": "kugou:audio:968889398",
+          "title": "抓紧你的手 (金玉良缘热门版)",
+          "rank": 401
+        },
+        {
+          "id": "kugou:audio:32027747",
+          "title": "简单爱",
+          "rank": 402
+        },
+        {
+          "id": "kugou:audio:32037873",
+          "title": "手放开",
+          "rank": 403
+        },
+        {
+          "id": "kugou:audio:821387254",
+          "title": "街角的晚风",
+          "rank": 404
+        },
+        {
+          "id": "kugou:audio:32190512",
+          "title": "倒带",
+          "rank": 405
+        },
+        {
+          "id": "kugou:audio:32029520",
+          "title": "珊瑚海",
+          "rank": 406
+        },
+        {
+          "id": "kugou:audio:39929863",
+          "title": "后会无期",
+          "rank": 407
+        },
+        {
+          "id": "kugou:audio:143901683",
+          "title": "醉千年",
+          "rank": 408
+        },
+        {
+          "id": "kugou:audio:28139826",
+          "title": "喜欢你",
+          "rank": 409
+        },
+        {
+          "id": "kugou:audio:39693885",
+          "title": "虚拟",
+          "rank": 410
+        },
+        {
+          "id": "kugou:audio:28682161",
+          "title": "Gasolina",
+          "rank": 411
+        },
+        {
+          "id": "kugou:audio:32042821",
+          "title": "花海",
+          "rank": 412
+        },
+        {
+          "id": "kugou:audio:32165140",
+          "title": "那些年",
+          "rank": 413
+        },
+        {
+          "id": "kugou:audio:989327896",
+          "title": "宿命之外",
+          "rank": 414
+        },
+        {
+          "id": "kugou:audio:32092492",
+          "title": "读心术",
+          "rank": 415
+        },
+        {
+          "id": "kugou:audio:89875458",
+          "title": "匆匆那年",
+          "rank": 416
+        },
+        {
+          "id": "kugou:audio:28248261",
+          "title": "少一点天份",
+          "rank": 417
+        },
+        {
+          "id": "kugou:audio:953375370",
+          "title": "互删 (我走以后)",
+          "rank": 418
+        },
+        {
+          "id": "kugou:audio:325452257",
+          "title": "我太笨",
+          "rank": 419
+        },
+        {
+          "id": "kugou:audio:32062059",
+          "title": "淘汰",
+          "rank": 420
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 28,
+      "upstream": [
+        {
+          "id": "kugou:audio:901845774",
+          "title": "野心家 (可是我啊听见风来自海上和天空)",
+          "rank": 421
+        },
+        {
+          "id": "kugou:audio:252193997",
+          "title": "你想要的",
+          "rank": 422
+        },
+        {
+          "id": "kugou:audio:64473833",
+          "title": "白色风车",
+          "rank": 423
+        },
+        {
+          "id": "kugou:audio:39690707",
+          "title": "后来的我们",
+          "rank": 424
+        },
+        {
+          "id": "kugou:audio:968532961",
+          "title": "DEMON'S SHOT (feat. DEMONDICE)",
+          "rank": 425
+        },
+        {
+          "id": "kugou:audio:32202017",
+          "title": "当爱在靠近",
+          "rank": 426
+        },
+        {
+          "id": "kugou:audio:32062063",
+          "title": "爱情转移",
+          "rank": 427
+        },
+        {
+          "id": "kugou:audio:278511146",
+          "title": "潮汐 (Natural)",
+          "rank": 428
+        },
+        {
+          "id": "kugou:audio:32257990",
+          "title": "西海情歌",
+          "rank": 429
+        },
+        {
+          "id": "kugou:audio:112672812",
+          "title": "为你我受冷风吹",
+          "rank": 430
+        },
+        {
+          "id": "kugou:audio:32062715",
+          "title": "手写的从前",
+          "rank": 431
+        },
+        {
+          "id": "kugou:audio:67155768",
+          "title": "雀跃",
+          "rank": 432
+        },
+        {
+          "id": "kugou:audio:40290044",
+          "title": "忘记时间",
+          "rank": 433
+        },
+        {
+          "id": "kugou:audio:68180932",
+          "title": "平凡之路",
+          "rank": 434
+        },
+        {
+          "id": "kugou:audio:967343389",
+          "title": "睡前别想太多",
+          "rank": 435
+        },
+        {
+          "id": "kugou:audio:993054990",
+          "title": "错过缘分也错过了你 (错过了缘分错过你)",
+          "rank": 436
+        },
+        {
+          "id": "kugou:audio:32055660",
+          "title": "半岛铁盒",
+          "rank": 437
+        },
+        {
+          "id": "kugou:audio:88032010",
+          "title": "等你的季节",
+          "rank": 438
+        },
+        {
+          "id": "kugou:audio:40248333",
+          "title": "推开世界的门",
+          "rank": 439
+        },
+        {
+          "id": "kugou:audio:986493506",
+          "title": "谁当好情人",
+          "rank": 440
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 25,
+      "upstream": [
+        {
+          "id": "kugou:audio:988679014",
+          "title": "不再信任何承诺",
+          "rank": 441
+        },
+        {
+          "id": "kugou:audio:102925089",
+          "title": "像风一样",
+          "rank": 442
+        },
+        {
+          "id": "kugou:audio:64517582",
+          "title": "男孩 (Live)",
+          "rank": 443
+        },
+        {
+          "id": "kugou:audio:28210005",
+          "title": "敢爱敢做",
+          "rank": 444
+        },
+        {
+          "id": "kugou:audio:974132935",
+          "title": "久别的人 (深情版)",
+          "rank": 445
+        },
+        {
+          "id": "kugou:audio:87063877",
+          "title": "人间情多",
+          "rank": 446
+        },
+        {
+          "id": "kugou:audio:32100653",
+          "title": "你听得到",
+          "rank": 447
+        },
+        {
+          "id": "kugou:audio:63968379",
+          "title": "琵琶行",
+          "rank": 448
+        },
+        {
+          "id": "kugou:audio:32076914",
+          "title": "美丽的神话",
+          "rank": 449
+        },
+        {
+          "id": "kugou:audio:980701875",
+          "title": "一夜寒风起 人间又一冬",
+          "rank": 450
+        },
+        {
+          "id": "kugou:audio:32042274",
+          "title": "意外",
+          "rank": 451
+        },
+        {
+          "id": "kugou:audio:64552673",
+          "title": "别怕我伤心",
+          "rank": 452
+        },
+        {
+          "id": "kugou:audio:32243389",
+          "title": "冬天的秘密",
+          "rank": 453
+        },
+        {
+          "id": "kugou:audio:101834677",
+          "title": "爱我还是他",
+          "rank": 454
+        },
+        {
+          "id": "kugou:audio:744579698",
+          "title": "亲爱的你啊",
+          "rank": 455
+        },
+        {
+          "id": "kugou:audio:39679365",
+          "title": "刚刚好",
+          "rank": 456
+        },
+        {
+          "id": "kugou:audio:28014584",
+          "title": "心之火",
+          "rank": 457
+        },
+        {
+          "id": "kugou:audio:65727954",
+          "title": "匿名的好友",
+          "rank": 458
+        },
+        {
+          "id": "kugou:audio:29155600",
+          "title": "我的歌声里 (remix：T.back)",
+          "rank": 459
+        },
+        {
+          "id": "kugou:audio:988935596",
+          "title": "不负你我",
+          "rank": 460
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 30,
+      "upstream": [
+        {
+          "id": "kugou:audio:32243387",
+          "title": "关不上的窗",
+          "rank": 461
+        },
+        {
+          "id": "kugou:audio:32194465",
+          "title": "不死之身",
+          "rank": 462
+        },
+        {
+          "id": "kugou:audio:653866860",
+          "title": "走走",
+          "rank": 463
+        },
+        {
+          "id": "kugou:audio:125336783",
+          "title": "Love Story",
+          "rank": 464
+        },
+        {
+          "id": "kugou:audio:913411455",
+          "title": "街角的晚风 (烟嗓R&B版)",
+          "rank": 465
+        },
+        {
+          "id": "kugou:audio:32094418",
+          "title": "Come Back To Me",
+          "rank": 466
+        },
+        {
+          "id": "kugou:audio:131022236",
+          "title": "落空",
+          "rank": 467
+        },
+        {
+          "id": "kugou:audio:949830051",
+          "title": "就忘了吧+言不由衷+不如+醒不来的梦+我会等 (青春遗憾万人live合唱版)",
+          "rank": 468
+        },
+        {
+          "id": "kugou:audio:32255261",
+          "title": "谁明浪子心",
+          "rank": 469
+        },
+        {
+          "id": "kugou:audio:269735538",
+          "title": "燕无歇",
+          "rank": 470
+        },
+        {
+          "id": "kugou:audio:353833243",
+          "title": "天地龙鳞",
+          "rank": 471
+        },
+        {
+          "id": "kugou:audio:893618187",
+          "title": "山歌追上云朵",
+          "rank": 472
+        },
+        {
+          "id": "kugou:audio:101834667",
+          "title": "就是爱你",
+          "rank": 473
+        },
+        {
+          "id": "kugou:audio:32108635",
+          "title": "水手",
+          "rank": 474
+        },
+        {
+          "id": "kugou:audio:985569323",
+          "title": "爱就爱了 (猛Lak House)",
+          "rank": 475
+        },
+        {
+          "id": "kugou:audio:32238945",
+          "title": "你不知道的事",
+          "rank": 476
+        },
+        {
+          "id": "kugou:audio:40289844",
+          "title": "不浪漫罪名",
+          "rank": 477
+        },
+        {
+          "id": "kugou:audio:335158992",
+          "title": "ua 1 siab Tso cia (remix：nkauj hmoob)",
+          "rank": 478
+        },
+        {
+          "id": "kugou:audio:984774939",
+          "title": "昨夜喝醉了特别的想你 (以为睡着了就不会想你)",
+          "rank": 479
+        },
+        {
+          "id": "kugou:audio:27770044",
+          "title": "一个人想着一个人",
+          "rank": 480
+        }
+      ]
+    },
+    {
+      "directRows": 20,
+      "aggregateRows": 20,
+      "metadataAgrees": true,
+      "relatedMvs": 25,
+      "upstream": [
+        {
+          "id": "kugou:audio:255787470",
+          "title": "不分手的恋爱",
+          "rank": 481
+        },
+        {
+          "id": "kugou:audio:980496513",
+          "title": "果宝特攻交响曲",
+          "rank": 482
+        },
+        {
+          "id": "kugou:audio:32184342",
+          "title": "曾经的你",
+          "rank": 483
+        },
+        {
+          "id": "kugou:audio:32078719",
+          "title": "老街",
+          "rank": 484
+        },
+        {
+          "id": "kugou:audio:68427255",
+          "title": "断点",
+          "rank": 485
+        },
+        {
+          "id": "kugou:audio:39560086",
+          "title": "父亲写的散文诗",
+          "rank": 486
+        },
+        {
+          "id": "kugou:audio:979600638",
+          "title": "gousial (LV Edit)",
+          "rank": 487
+        },
+        {
+          "id": "kugou:audio:267279314",
+          "title": "Poker Face",
+          "rank": 488
+        },
+        {
+          "id": "kugou:audio:40133305",
+          "title": "天若有情",
+          "rank": 489
+        },
+        {
+          "id": "kugou:audio:32236794",
+          "title": "爱情买卖",
+          "rank": 490
+        },
+        {
+          "id": "kugou:audio:32826701",
+          "title": "末班车 (Live)",
+          "rank": 491
+        },
+        {
+          "id": "kugou:audio:814503010",
+          "title": "Базовый минимум (最低配置)",
+          "rank": 492
+        },
+        {
+          "id": "kugou:audio:32147247",
+          "title": "失落沙洲",
+          "rank": 493
+        },
+        {
+          "id": "kugou:audio:36815507",
+          "title": "我只在乎你",
+          "rank": 494
+        },
+        {
+          "id": "kugou:audio:27358938",
+          "title": "有点甜",
+          "rank": 495
+        },
+        {
+          "id": "kugou:audio:27768737",
+          "title": "新地球",
+          "rank": 496
+        },
+        {
+          "id": "kugou:audio:417804925",
+          "title": "只若初见",
+          "rank": 497
+        },
+        {
+          "id": "kugou:audio:983872549",
+          "title": "慌啥子嘛 (静心版)",
+          "rank": 498
+        },
+        {
+          "id": "kugou:audio:992314798",
+          "title": "生活这一碗夹生的饭",
+          "rank": 499
+        },
+        {
+          "id": "kugou:audio:968086272",
+          "title": "我在等一个懂我的人 (深情版)",
+          "rank": 500
+        }
+      ]
+    }
+  ]
+}
